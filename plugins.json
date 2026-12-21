@@ -21,8 +21,15 @@
     "boenkkk.monokai-flat-fancy": "Monokai Flat Fancy Theme",
     "fsantomero.maven-helper": "Maven Helper",
     "gimso2x.git-graph": "Git Graph",
+    "jiusi.mybatis-log": "MyBatis Log",
+    "jiusi.statistic": "Statistic 代码统计",
+    "lucky.rainbow-brackets": "Rainbow Brackets",
+    "memitsuk.markdown-live-preview": "Markdown Live Preview",
     "mrboombastic.atom-material-icons": "Atom Material Icons",
+    "nikohxx.show-comment": "Show Comment",
+    "ruyimg.codeglance-pro": "CodeGlance Pro",
     "ruyimg.spring": "Spring & Spring Boot",
-    "sugar-is-everythong.code-map": "Code Map 代码地图"
+    "sugar-is-everythong.code-map": "Code Map 代码地图",
+    "weigram.hotreload": "Hot Reload"
   }
 }

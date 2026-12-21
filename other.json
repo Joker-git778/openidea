@@ -1,5 +1,11 @@
 {
   "general": {
     "updateSource": "github"
+  },
+  "notifications": {
+    "groups": {
+      "run": {},
+      "system": {}
+    }
   }
 }
