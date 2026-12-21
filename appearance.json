@@ -1,0 +1,7 @@
+{
+  "appearance": {
+    "fileIconTheme": "mrboombastic.atom-material-icons/atom-material",
+    "locale": "zh",
+    "theme": "plugin:boenkkk.monokai-flat-fancy/default"
+  }
+}

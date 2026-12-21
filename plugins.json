@@ -1,0 +1,18 @@
+{
+  "28471f9f-aa00-47e2-9e80-1645ee5ab8cf": {
+    "alivop.p3c": "Java Coding Guidelines",
+    "aritti.dotenv": ".env files",
+    "aritti.ignore": ".ignore",
+    "boenkkk.monokai-flat-fancy": "Monokai Flat Fancy Theme",
+    "fsantomero.maven-helper": "Maven Helper",
+    "jiusi.mybatis-log": "MyBatis Log",
+    "jiusi.statistic": "Statistic 代码统计",
+    "lucky.rainbow-brackets": "Rainbow Brackets",
+    "memitsuk.markdown-live-preview": "Markdown Live Preview",
+    "mrboombastic.atom-material-icons": "Atom Material Icons",
+    "nikohxx.show-comment": "Show Comment",
+    "ruyimg.codeglance-pro": "CodeGlance Pro",
+    "ruyimg.spring": "Spring & Spring Boot",
+    "weigram.hotreload": "Hot Reload"
+  }
+}
