@@ -14,5 +14,15 @@
     "ruyimg.codeglance-pro": "CodeGlance Pro",
     "ruyimg.spring": "Spring & Spring Boot",
     "weigram.hotreload": "Hot Reload"
+  },
+  "e9dd55d6-40f9-497a-8441-0314673dc43f": {
+    "aritti.dotenv": ".env files",
+    "aritti.ignore": ".ignore",
+    "boenkkk.monokai-flat-fancy": "Monokai Flat Fancy Theme",
+    "fsantomero.maven-helper": "Maven Helper",
+    "gimso2x.git-graph": "Git Graph",
+    "mrboombastic.atom-material-icons": "Atom Material Icons",
+    "ruyimg.spring": "Spring & Spring Boot",
+    "sugar-is-everythong.code-map": "Code Map 代码地图"
   }
 }
