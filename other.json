@@ -1,5 +1,17 @@
 {
   "general": {
     "updateSource": "github"
+  },
+  "notifications": {
+    "groups": {
+      "run": {
+        "display": "none",
+        "log": true
+      },
+      "system": {
+        "display": "balloon",
+        "log": true
+      }
+    }
   }
 }

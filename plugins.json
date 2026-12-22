@@ -16,6 +16,7 @@
     "weigram.hotreload": "Hot Reload"
   },
   "e9dd55d6-40f9-497a-8441-0314673dc43f": {
+    "alivop.p3c": "Java Coding Guidelines",
     "aritti.dotenv": ".env files",
     "aritti.ignore": ".ignore",
     "boenkkk.monokai-flat-fancy": "Monokai Flat Fancy Theme",
@@ -27,7 +28,6 @@
     "memitsuk.markdown-live-preview": "Markdown Live Preview",
     "mrboombastic.atom-material-icons": "Atom Material Icons",
     "nikohxx.show-comment": "Show Comment",
-    "ruyimg.codeglance-pro": "CodeGlance Pro",
     "ruyimg.spring": "Spring & Spring Boot",
     "sugar-is-everythong.code-map": "Code Map 代码地图",
     "weigram.hotreload": "Hot Reload"
