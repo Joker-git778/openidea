@@ -13,7 +13,7 @@
         "log": true
       },
       "system": {
-        "display": "balloon",
+        "display": "none",
         "log": true
       }
     }
