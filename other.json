@@ -4,6 +4,10 @@
   },
   "notifications": {
     "groups": {
+      "plugins": {
+        "display": "none",
+        "log": true
+      },
       "run": {
         "display": "none",
         "log": true
