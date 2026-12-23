@@ -7,6 +7,9 @@
     "colorScheme": "plugin-scheme:boenkkk.monokai-flat-fancy/default",
     "fontFamily": "JetBrains Mono",
     "fontSize": 16,
-    "lineHeight": 25
+    "lineHeight": 25,
+    "tabs": {
+      "multipleRows": true
+    }
   }
 }
