@@ -1,1 +1,3 @@
-{}
+{
+  "openidea.projectTree.options": "{\"showUnityMeta\":false,\"showUnityGenerated\":false,\"showHidden\":false,\"showExcluded\":true,\"compact\":true,\"foldersFirst\":true,\"sortBy\":\"name\",\"showUnityMetaWarnings\":true,\"autoscrollFromSource\":true,\"singleClickOpen\":false,\"singleClickExpand\":false,\"showMembers\":false,\"showRootPaths\":true,\"showFileDetails\":false,\"showScratches\":true,\"horizontalScroll\":true,\"showAllFiles\":false}"
+}
